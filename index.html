@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tania Builders</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+}
+
+/* HEADER */
+.header {
+  padding: 15px;
+  text-align: center;
+  background: black;
+  color: gold;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  height: 85vh;
+  background: url('https://i.ibb.co/Df2PxLdW') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background-color: rgba(0,0,0,0.7);
+  background-blend-mode: darken;
+}
+
+.hero h1 {
+  font-size: 34px;
+}
+
+/* BUTTON */
+.btn {
+  background: gold;
+  color: black;
+  padding: 10px 20px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* SECTION */
+.section {
+  padding: 30px 15px;
+  text-align: center;
+}
+
+/* PRODUCTS */
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.card {
+  background: #222;
+  padding: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+/* REVIEW */
+.review {
+  background: #222;
+  margin: 10px;
+  padding: 15px;
+}
+
+/* LANGUAGE */
+.lang {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+}
+
+/* BUTTONS */
+.whatsapp, .call {
+  position: fixed;
+  right: 20px;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  color: white;
+}
+
+.whatsapp {
+  bottom: 20px;
+  background: green;
+}
+
+.call {
+  bottom: 80px;
+  background: gold;
+  color: black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">TANIA BUILDERS</div>
+
+<!-- LANGUAGE -->
+<div class="lang">
+  <button onclick="setLang('en')">EN</button>
+  <button onclick="setLang('bn')">বাংলা</button>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1 id="title">Trusted Govt Contractor</h1>
+    <p id="subtitle">30 Years Experience | Kolkata</p>
+    <a href="https://wa.me/91XXXXXXXXXX?text=I%20need%20construction%20service" class="btn" id="btn">Get Quote</a>
+  </div>
+</div>
+
+<!-- MATERIALS -->
+<div class="section">
+  <h2 id="productTitle">Materials</h2>
+
+  <div class="products">
+    <div class="card">
+      <img src="https://i.ibb.co/NRkPj45">
+      <h3>Sand</h3>
+      <p>₹1200 / ton</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.ibb.co/ccbMMqmc">
+      <h3>Cement</h3>
+      <p>₹380 / bag</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.ibb.co/23DZjjt3">
+      <h3>Stone</h3>
+      <p>₹900 / ton</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.ibb.co/VpSyjSB7">
+      <h3>Dust</h3>
+      <p>₹700 / ton</p>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECTS -->
+<div class="section">
+  <h2 id="projectTitle">Projects</h2>
+
+  <div class="products">
+    <div class="card">
+      <h3>Road Work</h3>
+      <p>Govt Tender</p>
+    </div>
+    <div class="card">
+      <h3>House Construction</h3>
+      <p>Residential</p>
+    </div>
+  </div>
+</div>
+
+<!-- REVIEWS -->
+<div class="section">
+  <h2 id="reviewTitle">Customer Reviews</h2>
+
+  <div class="review">⭐️⭐️⭐️⭐️⭐️ Good quality work</div>
+  <div class="review">⭐️⭐️⭐️⭐️ Trusted contractor</div>
+</div>
+
+<!-- MAP -->
+<div class="section">
+  <h2 id="mapTitle">Location</h2>
+
+  <iframe 
+    src="https://maps.google.com/maps?q=Memanpur%20SK%20Para%20Kolkata&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    width="100%" height="250">
+  </iframe>
+</div>
+
+<!-- CONTACT -->
+<div class="section">
+  <h2 id="contactTitle">Contact</h2>
+  <p id="contactText">Memanpur, SK Para, Kolkata</p>
+</div>
+
+<!-- BUTTONS -->
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX?text=I%20need%20construction%20service">💬</a>
+<a class="call" href="tel:9XXXXXXXXX">📞</a>
+
+<script>
+function setLang(lang) {
+  if(lang === 'bn') {
+    document.getElementById('title').innerText = "বিশ্বাসযোগ্য সরকারি ঠিকাদার";
+    document.getElementById('subtitle').innerText = "৩০ বছরের অভিজ্ঞতা | কলকাতা";
+    document.getElementById('btn').innerText = "কোট নিন";
+    document.getElementById('productTitle').innerText = "নির্মাণ সামগ্রী";
+    document.getElementById('projectTitle').innerText = "প্রকল্প";
+    document.getElementById('reviewTitle').innerText = "গ্রাহক মতামত";
+    document.getElementById('mapTitle').innerText = "অবস্থান";
+    document.getElementById('contactTitle').innerText = "যোগাযোগ";
+    document.getElementById('contactText').innerText = "মেমনপুর, এস কে পাড়া, কলকাতা";
+  } else {
+    location.reload();
+  }
+}
+</script>
+
+</body>
+</html>
